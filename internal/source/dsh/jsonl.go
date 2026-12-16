@@ -11,7 +11,7 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/jadmadi/agentmeter/internal/zstd"
+	"github.com/jadmadi/agentmeter/v2/internal/zstd"
 )
 
 // readJSONL reads a plain .jsonl or Zstandard-compressed .jsonl.zstd file and

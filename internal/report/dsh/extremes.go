@@ -5,7 +5,7 @@ package dsh
 import (
 	"sort"
 
-	sourcedsh "github.com/jadmadi/agentmeter/internal/source/dsh"
+	sourcedsh "github.com/jadmadi/agentmeter/v2/internal/source/dsh"
 )
 
 // peakRow ports peak_row().

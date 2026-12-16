@@ -11,8 +11,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/jadmadi/agentmeter/internal/emit"
-	sourcecmd "github.com/jadmadi/agentmeter/internal/source/cmd"
+	"github.com/jadmadi/agentmeter/v2/internal/emit"
+	sourcecmd "github.com/jadmadi/agentmeter/v2/internal/source/cmd"
 )
 
 // These tests use the Python implementation as an independent oracle. They

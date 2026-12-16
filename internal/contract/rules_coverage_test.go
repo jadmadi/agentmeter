@@ -5,7 +5,7 @@ package contract_test
 import (
 	"testing"
 
-	"github.com/jadmadi/agentmeter/internal/contract"
+	"github.com/jadmadi/agentmeter/v2/internal/contract"
 )
 
 // allRuleIDs lists every rule id the package can report. It must stay in sync

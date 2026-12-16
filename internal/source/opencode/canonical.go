@@ -5,7 +5,7 @@ package ocsource
 import (
 	"fmt"
 
-	"github.com/jadmadi/agentmeter/internal/pyjson"
+	"github.com/jadmadi/agentmeter/v2/internal/pyjson"
 )
 
 // DedupDropKeys are removed recursively before hashing so a forked copy of a

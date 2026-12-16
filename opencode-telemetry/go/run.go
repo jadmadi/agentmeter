@@ -20,13 +20,13 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/jadmadi/agentmeter/internal/datewindow"
-	"github.com/jadmadi/agentmeter/internal/emit"
-	"github.com/jadmadi/agentmeter/internal/pyjson"
-	ocreport "github.com/jadmadi/agentmeter/internal/report/opencode"
-	ocsource "github.com/jadmadi/agentmeter/internal/source/opencode"
-	"github.com/jadmadi/agentmeter/internal/terminal"
-	ocweb "github.com/jadmadi/agentmeter/opencode-telemetry/web"
+	"github.com/jadmadi/agentmeter/v2/internal/datewindow"
+	"github.com/jadmadi/agentmeter/v2/internal/emit"
+	"github.com/jadmadi/agentmeter/v2/internal/pyjson"
+	ocreport "github.com/jadmadi/agentmeter/v2/internal/report/opencode"
+	ocsource "github.com/jadmadi/agentmeter/v2/internal/source/opencode"
+	"github.com/jadmadi/agentmeter/v2/internal/terminal"
+	ocweb "github.com/jadmadi/agentmeter/v2/opencode-telemetry/web"
 )
 
 // DefaultOutDir is CWD-relative because a binary cannot assume a source tree.

@@ -6,7 +6,7 @@ import (
 	"math"
 	"sort"
 
-	"github.com/jadmadi/agentmeter/internal/stats"
+	"github.com/jadmadi/agentmeter/v2/internal/stats"
 )
 
 // This file holds the CPython-parity numerics the report needs.

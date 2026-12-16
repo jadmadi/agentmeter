@@ -14,7 +14,7 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/jadmadi/agentmeter/internal/render"
+	"github.com/jadmadi/agentmeter/v2/internal/render"
 )
 
 // Width returns the terminal width from COLUMNS, defaulting to 80.

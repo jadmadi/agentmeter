@@ -5,7 +5,7 @@ package muse
 import (
 	"sort"
 
-	sourcemuse "github.com/jadmadi/agentmeter/internal/source/muse"
+	sourcemuse "github.com/jadmadi/agentmeter/v2/internal/source/muse"
 )
 
 // peakRow ports peak_row().

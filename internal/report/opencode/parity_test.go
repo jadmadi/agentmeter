@@ -15,9 +15,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/jadmadi/agentmeter/internal/pyjson"
-	"github.com/jadmadi/agentmeter/internal/stats"
-	"github.com/jadmadi/agentmeter/internal/testutil"
+	"github.com/jadmadi/agentmeter/v2/internal/pyjson"
+	"github.com/jadmadi/agentmeter/v2/internal/stats"
+	"github.com/jadmadi/agentmeter/v2/internal/testutil"
 )
 
 // goldenDir is the committed reference directory.

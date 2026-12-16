@@ -5,8 +5,8 @@ package ocreport
 import (
 	"sort"
 
-	ocsource "github.com/jadmadi/agentmeter/internal/source/opencode"
-	"github.com/jadmadi/agentmeter/internal/stats"
+	ocsource "github.com/jadmadi/agentmeter/v2/internal/source/opencode"
+	"github.com/jadmadi/agentmeter/v2/internal/stats"
 )
 
 // extremesResult carries the peak tables and the censoring facts the timed

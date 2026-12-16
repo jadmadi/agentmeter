@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/jadmadi/agentmeter/internal/contract"
+	"github.com/jadmadi/agentmeter/v2/internal/contract"
 )
 
 // loadFixture decodes a report twice: with the default float64 numbers and

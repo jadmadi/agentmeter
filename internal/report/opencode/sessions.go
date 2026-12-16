@@ -3,8 +3,8 @@
 package ocreport
 
 import (
-	ocsource "github.com/jadmadi/agentmeter/internal/source/opencode"
-	"github.com/jadmadi/agentmeter/internal/stats"
+	ocsource "github.com/jadmadi/agentmeter/v2/internal/source/opencode"
+	"github.com/jadmadi/agentmeter/v2/internal/stats"
 )
 
 // directStats is the per-session direct (subagent-exclusive) aggregate used by

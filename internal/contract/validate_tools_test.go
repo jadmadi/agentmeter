@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/jadmadi/agentmeter/internal/contract"
+	"github.com/jadmadi/agentmeter/v2/internal/contract"
 )
 
 func timingReasonsAny() []any {

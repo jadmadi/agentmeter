@@ -32,7 +32,7 @@ do not publish them without reviewing.
 ## Quick start
 
 ```bash
-go install github.com/jadmadi/agentmeter/cmd/agentmeter@latest
+go install github.com/jadmadi/agentmeter/v2/cmd/agentmeter@latest
 agentmeter cmd --serve
 agentmeter cmd --watch   # live rebuild while serving
 ```

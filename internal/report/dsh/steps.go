@@ -6,7 +6,7 @@ import (
 	"sort"
 	"time"
 
-	sourcedsh "github.com/jadmadi/agentmeter/internal/source/dsh"
+	sourcedsh "github.com/jadmadi/agentmeter/v2/internal/source/dsh"
 )
 
 // lookupIndexes mirrors the builder's ordered lookup tables and their

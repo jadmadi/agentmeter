@@ -1,7 +1,7 @@
 {
   "$schema": "https://jadmadi.net/schemas/project.schema.json",
   // Timestamp of the last metadata revision (Format: YY-MM-DD-HH-MM)
-  "lastEdit": "26-11-10-00-16",
+  "lastEdit": "26-12-16-21-20",
 
   // Unique identifier matching the project URL slug on jadmadi.net
   "id": "agentmeter",
@@ -13,7 +13,7 @@
   "tagline": "Local-first analytics and cross-tool comparison for AI coding agents",
 
   // Semantic version (SemVer, e.g. "0.18.0", or CalVer, e.g. "2026.9.0")
-  "version": "2.2.1",
+  "version": "2.2.2",
 
   // 2-3 sentence executive summary explaining what it does, why it exists, and zero-bullshit proof
   "summary": "AgentMeter reads the session stores that Command Code, OpenCode, Muse, and DeepSeek Harness (dsh) already write on disk, reconstructs per-step throughput, tokens, cache, cost, tool time, and session health, and renders filterable HTML and terminal reports. It compares any two tools with shared model-family pooling and explicit caveats. It is a single Go binary, read-only, offline, and sends nothing anywhere.",
@@ -50,13 +50,13 @@
   ],
 
   // Primary 1-line installation snippet (shown in copyable terminal widget)
-  "install_command": "go install github.com/jadmadi/agentmeter/cmd/agentmeter@latest",
+  "install_command": "go install github.com/jadmadi/agentmeter/v2/cmd/agentmeter@latest",
 
   // Multi-platform install commands (optional)
   "install_commands": {
-    "linux_macos": "go install github.com/jadmadi/agentmeter/cmd/agentmeter@latest",
-    "windows": "go install github.com/jadmadi/agentmeter/cmd/agentmeter@latest",
-    "go": "go install github.com/jadmadi/agentmeter/cmd/agentmeter@latest"
+    "linux_macos": "go install github.com/jadmadi/agentmeter/v2/cmd/agentmeter@latest",
+    "windows": "go install github.com/jadmadi/agentmeter/v2/cmd/agentmeter@latest",
+    "go": "go install github.com/jadmadi/agentmeter/v2/cmd/agentmeter@latest"
   },
 
   // Authoritative external links
@@ -64,7 +64,7 @@
     "github": "https://github.com/jadmadi/agentmeter",
     "website": "https://jadmadi.net/project/agentmeter",
     "docs": "https://github.com/jadmadi/agentmeter/blob/main/README.md",
-    "package": "https://pkg.go.dev/github.com/jadmadi/agentmeter"
+    "package": "https://pkg.go.dev/github.com/jadmadi/agentmeter/v2/cmd/agentmeter"
   },
 
   // Problem statement: What pain point does this solve?
@@ -98,7 +98,7 @@
     },
     {
       "question": "How do I install AgentMeter?",
-      "answer": "Use a precompiled release archive from GitHub, or run `go install github.com/jadmadi/agentmeter/cmd/agentmeter@latest` with Go 1.26 or newer. `./build.sh --all` builds the same six archives locally."
+      "answer": "Use a precompiled release archive from GitHub, or run `go install github.com/jadmadi/agentmeter/v2/cmd/agentmeter@latest` with Go 1.26 or newer. `./build.sh --all` builds the same six archives locally."
     },
     {
       "question": "Why is recorded cost called a floor?",

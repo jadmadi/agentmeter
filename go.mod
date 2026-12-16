@@ -1,4 +1,4 @@
-module github.com/jadmadi/agentmeter
+module github.com/jadmadi/agentmeter/v2
 
 go 1.26.0
 

@@ -36,7 +36,7 @@ titles and project names — do not publish them without reviewing.
 ## Quick start
 
 ```bash
-go install github.com/jadmadi/agentmeter/cmd/agentmeter@latest
+go install github.com/jadmadi/agentmeter/v2/cmd/agentmeter@latest
 agentmeter oc --serve
 agentmeter oc --watch   # live rebuild while serving
 ```

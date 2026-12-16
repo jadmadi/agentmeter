@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	shared "github.com/jadmadi/agentmeter/internal/compare"
+	shared "github.com/jadmadi/agentmeter/v2/internal/compare"
 )
 
 func writeToolReport(t *testing.T, data map[string]any, meta map[string]any) string {

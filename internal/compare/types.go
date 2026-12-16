@@ -15,7 +15,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/jadmadi/agentmeter/internal/pyjson"
+	"github.com/jadmadi/agentmeter/v2/internal/pyjson"
 )
 
 // SchemaVersion is the input report schema this package consumes.

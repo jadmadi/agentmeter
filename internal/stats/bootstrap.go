@@ -5,7 +5,7 @@ package stats
 import (
 	"sort"
 
-	"github.com/jadmadi/agentmeter/internal/stats/pyrandom"
+	"github.com/jadmadi/agentmeter/v2/internal/stats/pyrandom"
 )
 
 // BootstrapMedianCI mirrors telemetry_common.bootstrap_median_ci: a

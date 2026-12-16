@@ -6,11 +6,11 @@ import (
 	"os"
 	"strings"
 
-	cmdtelemetry "github.com/jadmadi/agentmeter/command-code-telemetry/go"
-	dshtelemetry "github.com/jadmadi/agentmeter/dsh-telemetry/go"
-	comparecli "github.com/jadmadi/agentmeter/internal/compare/cli"
-	musetelemetry "github.com/jadmadi/agentmeter/muse-telemetry/go"
-	octelemetry "github.com/jadmadi/agentmeter/opencode-telemetry/go"
+	cmdtelemetry "github.com/jadmadi/agentmeter/v2/command-code-telemetry/go"
+	dshtelemetry "github.com/jadmadi/agentmeter/v2/dsh-telemetry/go"
+	comparecli "github.com/jadmadi/agentmeter/v2/internal/compare/cli"
+	musetelemetry "github.com/jadmadi/agentmeter/v2/muse-telemetry/go"
+	octelemetry "github.com/jadmadi/agentmeter/v2/opencode-telemetry/go"
 )
 
 var (

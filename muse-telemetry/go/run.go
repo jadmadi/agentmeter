@@ -12,12 +12,12 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/jadmadi/agentmeter/internal/datewindow"
-	"github.com/jadmadi/agentmeter/internal/emit"
-	"github.com/jadmadi/agentmeter/internal/pyjson"
-	reportmuse "github.com/jadmadi/agentmeter/internal/report/muse"
-	sourcemuse "github.com/jadmadi/agentmeter/internal/source/muse"
-	museweb "github.com/jadmadi/agentmeter/muse-telemetry/web"
+	"github.com/jadmadi/agentmeter/v2/internal/datewindow"
+	"github.com/jadmadi/agentmeter/v2/internal/emit"
+	"github.com/jadmadi/agentmeter/v2/internal/pyjson"
+	reportmuse "github.com/jadmadi/agentmeter/v2/internal/report/muse"
+	sourcemuse "github.com/jadmadi/agentmeter/v2/internal/source/muse"
+	museweb "github.com/jadmadi/agentmeter/v2/muse-telemetry/web"
 )
 
 // Run executes the Muse subcommand and returns its exit code.

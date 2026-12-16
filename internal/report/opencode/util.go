@@ -7,7 +7,7 @@ import (
 	"math"
 	"sort"
 
-	"github.com/jadmadi/agentmeter/internal/stats"
+	"github.com/jadmadi/agentmeter/v2/internal/stats"
 )
 
 // obj builds a report object from alternating key/value pairs. Using it keeps

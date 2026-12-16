@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	shared "github.com/jadmadi/agentmeter/internal/compare"
-	"github.com/jadmadi/agentmeter/internal/stats"
+	shared "github.com/jadmadi/agentmeter/v2/internal/compare"
+	"github.com/jadmadi/agentmeter/v2/internal/stats"
 )
 
 // ---- synthetic schema v3 reports -------------------------------------------
