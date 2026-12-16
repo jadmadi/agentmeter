@@ -6,7 +6,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/jadmadi/agentmeter/internal/contract"
+	"github.com/jadmadi/agentmeter/v2/internal/contract"
 )
 
 // goodReport is the known-good fixture from

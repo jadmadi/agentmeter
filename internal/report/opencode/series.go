@@ -6,8 +6,8 @@ import (
 	"sort"
 	"time"
 
-	ocsource "github.com/jadmadi/agentmeter/internal/source/opencode"
-	"github.com/jadmadi/agentmeter/internal/stats"
+	ocsource "github.com/jadmadi/agentmeter/v2/internal/source/opencode"
+	"github.com/jadmadi/agentmeter/v2/internal/stats"
 )
 
 // localDate is ts.astimezone().date().isoformat().

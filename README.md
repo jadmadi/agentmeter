@@ -38,7 +38,7 @@ tar -xzf agentmeter-<version>-linux-amd64.tar.gz
 Source install:
 
 ```bash
-go install github.com/jadmadi/agentmeter/cmd/agentmeter@latest
+go install github.com/jadmadi/agentmeter/v2/cmd/agentmeter@latest
 ```
 
 Build from a clone:

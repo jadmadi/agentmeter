@@ -10,9 +10,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/jadmadi/agentmeter/internal/contract"
-	ocsource "github.com/jadmadi/agentmeter/internal/source/opencode"
-	"github.com/jadmadi/agentmeter/internal/stats"
+	"github.com/jadmadi/agentmeter/v2/internal/contract"
+	ocsource "github.com/jadmadi/agentmeter/v2/internal/source/opencode"
+	"github.com/jadmadi/agentmeter/v2/internal/stats"
 )
 
 // fitKey identifies one per-model regression.

@@ -12,12 +12,12 @@ import (
 	"path/filepath"
 	"strings"
 
-	cmdweb "github.com/jadmadi/agentmeter/command-code-telemetry/web"
-	"github.com/jadmadi/agentmeter/internal/datewindow"
-	"github.com/jadmadi/agentmeter/internal/emit"
-	"github.com/jadmadi/agentmeter/internal/pyjson"
-	reportcmd "github.com/jadmadi/agentmeter/internal/report/cmd"
-	sourcecmd "github.com/jadmadi/agentmeter/internal/source/cmd"
+	cmdweb "github.com/jadmadi/agentmeter/v2/command-code-telemetry/web"
+	"github.com/jadmadi/agentmeter/v2/internal/datewindow"
+	"github.com/jadmadi/agentmeter/v2/internal/emit"
+	"github.com/jadmadi/agentmeter/v2/internal/pyjson"
+	reportcmd "github.com/jadmadi/agentmeter/v2/internal/report/cmd"
+	sourcecmd "github.com/jadmadi/agentmeter/v2/internal/source/cmd"
 )
 
 // Run executes the Command Code subcommand and returns its exit code.

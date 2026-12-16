@@ -5,7 +5,7 @@ package cmd
 import (
 	"sort"
 
-	sourcecmd "github.com/jadmadi/agentmeter/internal/source/cmd"
+	sourcecmd "github.com/jadmadi/agentmeter/v2/internal/source/cmd"
 )
 
 // orderedGroups keeps first-appearance order for grouped rows, which Python

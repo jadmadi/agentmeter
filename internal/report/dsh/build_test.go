@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/jadmadi/agentmeter/internal/contract"
-	sourcedsh "github.com/jadmadi/agentmeter/internal/source/dsh"
+	"github.com/jadmadi/agentmeter/v2/internal/contract"
+	sourcedsh "github.com/jadmadi/agentmeter/v2/internal/source/dsh"
 )
 
 func TestBuildValidatesDshContract(t *testing.T) {

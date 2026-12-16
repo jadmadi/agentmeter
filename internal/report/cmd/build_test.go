@@ -12,9 +12,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/jadmadi/agentmeter/internal/contract"
-	sourcecmd "github.com/jadmadi/agentmeter/internal/source/cmd"
-	"github.com/jadmadi/agentmeter/internal/testutil"
+	"github.com/jadmadi/agentmeter/v2/internal/contract"
+	sourcecmd "github.com/jadmadi/agentmeter/v2/internal/source/cmd"
+	"github.com/jadmadi/agentmeter/v2/internal/testutil"
 )
 
 func TestMain(m *testing.M) {

@@ -12,12 +12,12 @@ import (
 	"path/filepath"
 	"strings"
 
-	dshweb "github.com/jadmadi/agentmeter/dsh-telemetry/web"
-	"github.com/jadmadi/agentmeter/internal/datewindow"
-	"github.com/jadmadi/agentmeter/internal/emit"
-	"github.com/jadmadi/agentmeter/internal/pyjson"
-	reportdsh "github.com/jadmadi/agentmeter/internal/report/dsh"
-	sourcedsh "github.com/jadmadi/agentmeter/internal/source/dsh"
+	dshweb "github.com/jadmadi/agentmeter/v2/dsh-telemetry/web"
+	"github.com/jadmadi/agentmeter/v2/internal/datewindow"
+	"github.com/jadmadi/agentmeter/v2/internal/emit"
+	"github.com/jadmadi/agentmeter/v2/internal/pyjson"
+	reportdsh "github.com/jadmadi/agentmeter/v2/internal/report/dsh"
+	sourcedsh "github.com/jadmadi/agentmeter/v2/internal/source/dsh"
 )
 
 // Run executes the DSH subcommand and returns its exit code.

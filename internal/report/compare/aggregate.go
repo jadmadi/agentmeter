@@ -6,7 +6,7 @@ import (
 	"sort"
 	"time"
 
-	shared "github.com/jadmadi/agentmeter/internal/compare"
+	shared "github.com/jadmadi/agentmeter/v2/internal/compare"
 )
 
 // comparisonWindow is the shared date window the comparison runs over.

@@ -6,10 +6,10 @@ import (
 	"math"
 	"sort"
 
-	"github.com/jadmadi/agentmeter/internal/contract"
+	"github.com/jadmadi/agentmeter/v2/internal/contract"
 
-	ocsource "github.com/jadmadi/agentmeter/internal/source/opencode"
-	"github.com/jadmadi/agentmeter/internal/stats"
+	ocsource "github.com/jadmadi/agentmeter/v2/internal/source/opencode"
+	"github.com/jadmadi/agentmeter/v2/internal/stats"
 )
 
 // costModel is one cost.byModel entry plus the typed values the aggregate

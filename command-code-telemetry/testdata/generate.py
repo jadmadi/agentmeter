@@ -436,7 +436,7 @@ def main() -> int:
     ])
     write(FIXTURE / "empty" / "session-empty.jsonl", [])
     write(FIXTURE / "empty" / "session-empty.meta.json", [json.dumps({"title": "Empty"})])
-    write(FIXTURE / "empty" / "session-empty.JSONL", [
+    write(FIXTURE / "empty" / "session-upper.JSONL", [
         json.dumps(session_record("sess-upper", "/work/upper")),
     ])
 

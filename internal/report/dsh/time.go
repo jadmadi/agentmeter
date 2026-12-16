@@ -6,7 +6,7 @@ import (
 	"sort"
 	"time"
 
-	sourcedsh "github.com/jadmadi/agentmeter/internal/source/dsh"
+	sourcedsh "github.com/jadmadi/agentmeter/v2/internal/source/dsh"
 )
 
 // ledgerIndexes groups ledger entries the way the builder does for the

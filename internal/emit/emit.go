@@ -14,7 +14,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/jadmadi/agentmeter/internal/pyjson"
+	"github.com/jadmadi/agentmeter/v2/internal/pyjson"
 )
 
 // Output file names, matching the Python writers.

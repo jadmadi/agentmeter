@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/jadmadi/agentmeter/internal/terminal"
+	"github.com/jadmadi/agentmeter/v2/internal/terminal"
 )
 
 // printSummary renders a compact, unit-explicit terminal summary.

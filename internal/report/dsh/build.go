@@ -17,8 +17,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/jadmadi/agentmeter/internal/contract"
-	sourcedsh "github.com/jadmadi/agentmeter/internal/source/dsh"
+	"github.com/jadmadi/agentmeter/v2/internal/contract"
+	sourcedsh "github.com/jadmadi/agentmeter/v2/internal/source/dsh"
 )
 
 // SchemaVersion is the report schema emitted by both builders.

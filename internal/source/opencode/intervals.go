@@ -5,7 +5,7 @@ package ocsource
 import (
 	"sort"
 
-	"github.com/jadmadi/agentmeter/internal/stats"
+	"github.com/jadmadi/agentmeter/v2/internal/stats"
 )
 
 // Interval is one millisecond [Start, End] window.

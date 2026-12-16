@@ -6,7 +6,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/jadmadi/agentmeter/internal/contract"
+	"github.com/jadmadi/agentmeter/v2/internal/contract"
 )
 
 // mutation breaks one invariant of a known-good report and names the rule that

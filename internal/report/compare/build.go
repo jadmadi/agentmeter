@@ -12,8 +12,8 @@ import (
 	"strings"
 	"time"
 
-	shared "github.com/jadmadi/agentmeter/internal/compare"
-	"github.com/jadmadi/agentmeter/internal/pyjson"
+	shared "github.com/jadmadi/agentmeter/v2/internal/compare"
+	"github.com/jadmadi/agentmeter/v2/internal/pyjson"
 )
 
 const (

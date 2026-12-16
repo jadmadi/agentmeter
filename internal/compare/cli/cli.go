@@ -19,12 +19,12 @@ import (
 	"strings"
 	"time"
 
-	shared "github.com/jadmadi/agentmeter/internal/compare"
-	compareweb "github.com/jadmadi/agentmeter/internal/compare/web"
-	"github.com/jadmadi/agentmeter/internal/emit"
-	"github.com/jadmadi/agentmeter/internal/pyjson"
-	reportcompare "github.com/jadmadi/agentmeter/internal/report/compare"
-	"github.com/jadmadi/agentmeter/internal/terminal"
+	shared "github.com/jadmadi/agentmeter/v2/internal/compare"
+	compareweb "github.com/jadmadi/agentmeter/v2/internal/compare/web"
+	"github.com/jadmadi/agentmeter/v2/internal/emit"
+	"github.com/jadmadi/agentmeter/v2/internal/pyjson"
+	reportcompare "github.com/jadmadi/agentmeter/v2/internal/report/compare"
+	"github.com/jadmadi/agentmeter/v2/internal/terminal"
 )
 
 // DefaultOutDir is CWD-relative, like the per-tool defaults.

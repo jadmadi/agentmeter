@@ -15,15 +15,15 @@ import (
 
 	_ "modernc.org/sqlite"
 
-	"github.com/jadmadi/agentmeter/internal/emit"
-	reportcmd "github.com/jadmadi/agentmeter/internal/report/cmd"
-	reportcompare "github.com/jadmadi/agentmeter/internal/report/compare"
-	reportdsh "github.com/jadmadi/agentmeter/internal/report/dsh"
-	reportmuse "github.com/jadmadi/agentmeter/internal/report/muse"
-	ocreport "github.com/jadmadi/agentmeter/internal/report/opencode"
-	sourcecmd "github.com/jadmadi/agentmeter/internal/source/cmd"
-	sourcedsh "github.com/jadmadi/agentmeter/internal/source/dsh"
-	sourcemuse "github.com/jadmadi/agentmeter/internal/source/muse"
+	"github.com/jadmadi/agentmeter/v2/internal/emit"
+	reportcmd "github.com/jadmadi/agentmeter/v2/internal/report/cmd"
+	reportcompare "github.com/jadmadi/agentmeter/v2/internal/report/compare"
+	reportdsh "github.com/jadmadi/agentmeter/v2/internal/report/dsh"
+	reportmuse "github.com/jadmadi/agentmeter/v2/internal/report/muse"
+	ocreport "github.com/jadmadi/agentmeter/v2/internal/report/opencode"
+	sourcecmd "github.com/jadmadi/agentmeter/v2/internal/source/cmd"
+	sourcedsh "github.com/jadmadi/agentmeter/v2/internal/source/dsh"
+	sourcemuse "github.com/jadmadi/agentmeter/v2/internal/source/muse"
 )
 
 func repoPath(t *testing.T, parts ...string) string {

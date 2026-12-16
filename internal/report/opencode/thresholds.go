@@ -3,7 +3,7 @@
 package ocreport
 
 import (
-	ocsource "github.com/jadmadi/agentmeter/internal/source/opencode"
+	ocsource "github.com/jadmadi/agentmeter/v2/internal/source/opencode"
 )
 
 // IsTimed mirrors telemetry.py:is_timed with the configured thresholds:

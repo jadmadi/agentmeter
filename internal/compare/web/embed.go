@@ -6,7 +6,7 @@ import (
 	_ "embed"
 	"strings"
 
-	shared "github.com/jadmadi/agentmeter/internal/compare"
+	shared "github.com/jadmadi/agentmeter/v2/internal/compare"
 )
 
 // IndexHTML is the cross-tool comparison shell. It reads comparison-data.js

@@ -7,7 +7,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/jadmadi/agentmeter/internal/stats"
+	"github.com/jadmadi/agentmeter/v2/internal/stats"
 )
 
 // NormalizeFamily reduces a model id and short name to a cross-tool family

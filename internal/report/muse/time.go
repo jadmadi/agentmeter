@@ -6,7 +6,7 @@ import (
 	"sort"
 	"time"
 
-	sourcemuse "github.com/jadmadi/agentmeter/internal/source/muse"
+	sourcemuse "github.com/jadmadi/agentmeter/v2/internal/source/muse"
 )
 
 // ledgerIndexes groups ledger entries the way the builder does for the

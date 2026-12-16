@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/jadmadi/agentmeter/internal/emit"
-	"github.com/jadmadi/agentmeter/internal/pyjson"
+	"github.com/jadmadi/agentmeter/v2/internal/emit"
+	"github.com/jadmadi/agentmeter/v2/internal/pyjson"
 )
 
 const testHTML = `<!doctype html>

@@ -5,7 +5,7 @@ package ocreport
 import (
 	"sort"
 
-	ocsource "github.com/jadmadi/agentmeter/internal/source/opencode"
+	ocsource "github.com/jadmadi/agentmeter/v2/internal/source/opencode"
 )
 
 // sentinelFrac renders round(value, ndigits) or the -1 sentinel.
